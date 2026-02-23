@@ -1,0 +1,27 @@
+#:schema ./node_modules/wrangler/config-schema.json
+account_id = "your_account_id"
+main = ".open-next/worker.js"
+name = "preset-library"
+compatibility_date = "2025-04-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+
+[assets]
+directory = ".open-next/assets"
+binding = "ASSETS"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "preset-library-db"
+database_id = "your_database_id"
+
+[[r2_buckets]]
+bucket_name = "preset-library-images"
+binding = "R2_BUCKET"
+
+[vars]
+DELETE_PASSWORD = "your_delete_password"
+
+# [[routes]]
+# pattern = "your-domain.example.com"
+# custom_domain = true
